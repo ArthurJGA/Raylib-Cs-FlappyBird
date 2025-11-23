@@ -1,0 +1,11 @@
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/FlappyBird
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/FlappyBird.dll
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/FlappyBird.deps.json
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/FlappyBird.runtimeconfig.json
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/FlappyBird.pdb
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/Raylib-cs.dll
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/runtimes/linux-x64/native/libraylib.so
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/runtimes/osx-arm64/native/libraylib.dylib
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/runtimes/osx-x64/native/libraylib.dylib
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/runtimes/win-x64/native/raylib.dll
+/home/Styl3/RayLibGames/FlappyBird/bin/Release/net9.0/publish/runtimes/win-x86/native/raylib.dll
